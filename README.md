@@ -2,14 +2,14 @@
 
 An AI model that generates handwritten text (images and PDFs) that looks like my own handwriting.
 
-**Status:** early stage. Research and planning are done; there is no model code in this repo yet.
+**Status:** early stage. Planning stage; there is no model code in this repo yet.
 
 ## Idea
 
-- **Ink only.** The model generates just the pen strokes. Paper, ruled lines, pen colour and PDF layout are added by code afterwards.
-- **Word by word.** Words are generated one at a time, then code arranges them into lines and pages.
-- **Pretrain, then fine-tune.** The plan is to pretrain a word-level diffusion model on the IAM Handwriting Database, then fine-tune it on a small set of my own handwriting scans.
-- The model and training approach are not final. Candidates under consideration are WordStylist, One-DM and DiffusionPen.
+- **A model of my own handwriting**, for my own use.
+- **Word by word.** The model generates word images, then code arranges them into lines and pages.
+- **DiffusionPen first.** Try the pretrained model, then pretrain on the IAM Handwriting Database myself. WordStylist is the fallback if quality is poor.
+- **Two styles.** Handwriting on paper and digital (pen tablet) handwriting are kept as separate datasets.
 
 ## Data (not included)
 
