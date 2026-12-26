@@ -1,4 +1,4 @@
-# iWrite
+# ZaidWrite
 
 An AI model that generates handwritten text (images and PDFs) that looks like my own handwriting.
 
