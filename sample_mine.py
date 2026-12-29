@@ -55,6 +55,10 @@ def load_models():
     )
     unet = DataParallel(unet, device_ids=ids).to(DEVICE)
     unet.load_state_dict(torch.load(UNET_WEIGHTS, map_location=DEVICE))
+    if tuned := os.environ.get("TUNED"):  # fine-tuned weights on top of the originals
+        result = unet.load_state_dict(torch.load(tuned, map_location=DEVICE), strict=False)
+        assert not result.unexpected_keys, result.unexpected_keys
+        print("using fine-tuned weights:", tuned)
     unet.eval()
 
     style = ImageEncoder(model_name="mobilenetv2_100", num_classes=0, pretrained=True)
