@@ -8,7 +8,7 @@ An AI model that generates handwritten text (images and PDFs) that looks like my
 
 - **A model of my own handwriting**, for my own use.
 - **Word by word.** The model generates word images, then code arranges them into lines and pages.
-- **DiffusionPen first.** Try the pretrained model, then pretrain on the IAM Handwriting Database myself. WordStylist is the fallback if quality is poor.
+- **DiffusionPen first.** Use the pretrained model with a few samples of my handwriting. WordStylist is the fallback if quality is poor.
 - **Two styles.** Handwriting on paper and digital (pen tablet) handwriting are kept as separate datasets.
 
 ## Data (not included)
