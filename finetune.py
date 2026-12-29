@@ -17,7 +17,7 @@ from sample_mine import DEVICE, generate, load_models, prepare, to_tensor
 import torch
 import torchvision
 
-STEPS = 3000
+STEPS = 6000
 BATCH = 16
 LR = 1e-5
 EMA_DECAY = 0.995
