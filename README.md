@@ -2,7 +2,7 @@
 
 An AI model that generates handwritten text (images and PDFs) that looks like my own handwriting.
 
-**Status:** early stage. Planning stage; there is no model code in this repo yet.
+**Status:** early stage. Testing pretrained DiffusionPen; `sample_mine.py` generates words from 5 samples of my handwriting.
 
 ## Idea
 
